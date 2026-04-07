@@ -1,0 +1,151 @@
+{
+    "graphs": [
+        {
+            "name": "Default Graph",
+            "airports": {
+                "Delhi": [
+                    0,
+                    0
+                ],
+                "Mumbai": [
+                    3,
+                    2
+                ],
+                "Chandigarh": [
+                    1,
+                    4
+                ],
+                "Amritsar": [
+                    2,
+                    5
+                ],
+                "Bangalore": [
+                    5,
+                    1
+                ]
+            },
+            "routes": [
+                [
+                    "Delhi",
+                    "Mumbai",
+                    10
+                ],
+                [
+                    "Delhi",
+                    "Chandigarh",
+                    5
+                ],
+                [
+                    "Chandigarh",
+                    "Amritsar",
+                    3
+                ],
+                [
+                    "Mumbai",
+                    "Bangalore",
+                    8
+                ],
+                [
+                    "Delhi",
+                    "Bangalore",
+                    15
+                ],
+                [
+                    "Amritsar",
+                    "Mumbai",
+                    17
+                ],
+                [
+                    "Chandigarh",
+                    "Mumbai",
+                    14
+                ]
+            ],
+            "flights": [
+                {
+                    "flight": "F1",
+                    "src": "Mumbai",
+                    "dest": "Delhi",
+                    "fuel": 6,
+                    "profit": 10
+                },
+                {
+                    "flight": "F2",
+                    "src": "Delhi",
+                    "dest": "Chandigarh",
+                    "fuel": 4,
+                    "profit": 4
+                },
+                {
+                    "flight": "F2",
+                    "src": "Chandigarh",
+                    "dest": "Mumbai",
+                    "fuel": 8,
+                    "profit": 10
+                }
+            ]
+        },
+        {
+            "name": "Graph 2",
+            "airports": {
+                "Mumbai": [
+                    1,
+                    1
+                ],
+                "Kerela": [
+                    3,
+                    1
+                ],
+                "Pune": [
+                    2,
+                    3
+                ],
+                "Indore": [
+                    2,
+                    2
+                ],
+                "Lucknow": [
+                    1,
+                    4
+                ]
+            },
+            "routes": [
+                [
+                    "Mumbai",
+                    "Indore",
+                    7
+                ],
+                [
+                    "Pune",
+                    "Indore",
+                    8
+                ],
+                [
+                    "Lucknow",
+                    "Pune",
+                    15
+                ],
+                [
+                    "Pune",
+                    "Kerela",
+                    20
+                ],
+                [
+                    "Mumbai",
+                    "Lucknow",
+                    16
+                ],
+                [
+                    "Indore",
+                    "Lucknow",
+                    23
+                ],
+                [
+                    "Indore",
+                    "Kerela",
+                    25
+                ]
+            ]
+        }
+    ]
+}
